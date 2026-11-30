@@ -1,4 +1,4 @@
-#Cara Buat file dengan terminal Linux
+# Cara Buat file dengan terminal Linux
 
 ```
 1.cd Documents
