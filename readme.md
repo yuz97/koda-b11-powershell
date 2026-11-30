@@ -9,11 +9,11 @@
 
 # Charlie Puth
 
-```Attention
-How Long
-One Call Away
-See U Again
-We Dont talk Anymore
+```Charlie Puth - Attention.mp3
+Charlie Puth - How Long.mp3
+Charlie Puth - One Call Away.mp3
+Charlie Puth - See U Again.mp3
+Charlie Puth - We Don't talk Anymore.mp3
 ```
 
 # Justin Beiber
@@ -32,4 +32,22 @@ We Dont talk Anymore
 "Why don't we - Hooked.mp3"
 "Why don't we - Talk.mp3"
 "Why don't we - These Girls.mp3"
+```
+
+# ST 12
+
+```ST-12 - Aku masih sayang.mp3
+ST-12 - Aku tak sanggup lagi.mp3
+ST-12 - Asmara.mp3
+ST-12 - Jangan pernah berubah.mp3
+ST-12 - P.U.S.P.A (Putuskan Saja Pacarmu).mp3
+```
+
+# One Republic
+
+```'One Republic - Counting Stars.mp3'
+'One Republic - Good Life.mp3'
+"One Republic - I'Aint Worried.mp3"
+'One Republic - No Vacancy.mp3'
+'One Republic - Secret.mp3'
 ```
